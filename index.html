@@ -4,76 +4,101 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>صالة الأرسنال | PlayStation</title>
+<title>صالة الأرسنال PS4</title>
 <style>
 *{box-sizing:border-box}
 body{
-margin:0;
-background:#101522;
-color:white;
-font-family:Arial,sans-serif;
-text-align:center;
+margin:0;background:#080808;color:white;
+font-family:Arial,sans-serif;text-align:center
 }
-main{max-width:650px;margin:auto;padding:25px 18px}
+header{
+padding:35px 10px;
+background:linear-gradient(135deg,#510000,#090909);
+border-bottom:3px solid red
+}
 .logo{
-width:115px;height:115px;
-border:3px solid #e8bd65;
-border-radius:28px;
-display:grid;place-items:center;
-margin:35px auto 20px;
-font-size:75px;color:#e8bd65;
+font-size:42px;font-weight:bold;color:#ff2222;
+text-shadow:0 0 15px red
 }
-h1,h2{color:#e8bd65}
-h1{font-size:32px}
-.subtitle{font-size:19px;margin:25px 0 45px}
-section{
-background:#1b263a;
-border:1px solid #56647b;
-border-radius:28px;
-padding:30px 20px;
-margin:20px 0;
+h2{color:#ff3030}
+.container{max-width:600px;margin:25px auto;padding:12px}
+.panel{
+background:#171717;border:1px solid #a00000;
+border-radius:15px;padding:20px;margin:18px 0
 }
-p{font-size:19px;line-height:2}
-a{
-display:block;
-text-decoration:none;
-padding:19px 10px;
-margin:17px 0;
-border-radius:18px;
-font-size:19px;
-font-weight:bold;
+select,button{
+width:100%;padding:15px;border-radius:10px;
+font-size:18px;margin-top:12px
 }
-.gold{background:#e8bd65;color:#171717}
-.dark{border:1px solid #e8bd65;color:white}
-footer{color:#ccc;line-height:2;margin:35px 0}
+select{
+background:#080808;color:white;border:1px solid red
+}
+button{
+background:linear-gradient(90deg,#850000,#ed1111);
+color:white;border:0;font-weight:bold
+}
+footer{padding:25px;color:#aaa}
 </style>
 </head>
 <body>
-<main>
-<div class="logo">A</div>
-<h1>صالة الأرسنال</h1>
-<p class="subtitle">لألعاب وصيانة أجهزة البلايستيشن</p>
+<header>
+<div class="logo">ARSENAL</div>
+<h2>صالة الأرسنال لألعاب البلايستيشن</h2>
+<p>مرحباً بكم في عالم PS4</p>
+</header>
 
-<section>
-<h2>مرحباً بكم</h2>
-<p>بوابتكم لخدمات PlayStation 3 و PlayStation 4 و PlayStation 5</p>
+<div class="container">
+<div class="panel">
+<h2>🎮 نظام PS4</h2>
+<p>اختر إصدار جهازك</p>
+<select id="version">
+<option value="">اختر إصدار النظام</option>
+<option>5.05</option>
+<option>6.72</option>
+<option>7.02</option>
+<option>7.55</option>
+<option>9.00</option>
+<option>9.03</option>
+<option>9.60</option>
+<option>10.00</option>
+<option>10.01</option>
+<option>11.00</option>
+<option>11.02</option>
+<option>12.00</option>
+<option>12.02</option>
+<option>13.00</option>
+<option>13.02</option>
+</select>
+<button onclick="showVersion()">متابعة</button>
+<p id="result"></p>
+</div>
 
-<a class="gold" href="https://gamerhack.github.io/g2a/">
-الدخول إلى GoldHEN Multi FW
-</a>
+<div class="panel">
+<h2>خدمات صالة الأرسنال</h2>
+<p>✔ صيانة أجهزة PS4</p>
+<p>✔ تثبيت الألعاب</p>
+<p>✔ خدمات الأنظمة والبرمجيات</p>
+<p>✔ صيانة أيدي التحكم</p>
+</div>
 
-<a class="dark" href="https://github.com/">
-موقع المطور والمصادر
-</a>
-
-<p>تحقق من توافق إصدار نظام جهازك قبل الاستخدام.</p>
-</section>
+<div class="panel">
+<h2>تواصل معنا</h2>
+<p>شبوة / عتق - السوق القديم</p>
+<p>بجانب مسجد ذيبان</p>
+<p>777610067</p>
+</div>
+</div>
 
 <footer>
-<strong>صالة الأرسنال لألعاب البلايستيشن</strong>
-<p>شبوة / عتق<br>السوق القديم بجانب مسجد ذيبان</p>
-<p>للتواصل: 777610067</p>
+جميع الحقوق محفوظة © صالة الأرسنال
 </footer>
-</main>
+
+<script>
+function showVersion(){
+let v=document.getElementById("version").value;
+document.getElementById("result").innerText=
+v ? "تم اختيار إصدار النظام: "+v : "اختر إصدار النظام أولاً";
+}
+</script>
 </body>
 </html>
