@@ -4,101 +4,210 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>صالة الأرسنال PS4</title>
+<meta name="theme-color" content="#080808">
+<title>صالة الأرسنال | Arsenal</title>
+
 <style>
 *{box-sizing:border-box}
 body{
 margin:0;background:#080808;color:white;
-font-family:Arial,sans-serif;text-align:center
+font-family:Arial,Tahoma,sans-serif;text-align:center
 }
 header{
-padding:35px 10px;
-background:linear-gradient(135deg,#510000,#090909);
-border-bottom:3px solid red
+padding:35px 12px;
+background:linear-gradient(140deg,#490000,#090909);
+border-bottom:4px solid #e50914
 }
-.logo{
-font-size:42px;font-weight:bold;color:#ff2222;
-text-shadow:0 0 15px red
+.shield{
+width:85px;height:95px;margin:auto;
+background:linear-gradient(145deg,#f5c542,#a66a00);
+clip-path:polygon(5% 0,95% 0,85% 75%,50% 100%,15% 75%);
+display:grid;place-items:center;
 }
-h2{color:#ff3030}
-.container{max-width:600px;margin:25px auto;padding:12px}
+.shield span{
+width:90%;height:92%;
+background:#700000;
+clip-path:polygon(5% 0,95% 0,85% 75%,50% 100%,15% 75%);
+display:grid;place-items:center;
+font-size:48px;font-weight:bold;color:#f5c542
+}
+.brand{
+font-size:40px;color:#ff2020;
+font-weight:bold;text-shadow:0 0 15px red;
+margin-top:12px
+}
+header h1{font-size:25px;color:#f5c542}
+header p{color:#ddd}
+.container{max-width:650px;margin:25px auto;padding:12px}
 .panel{
-background:#171717;border:1px solid #a00000;
-border-radius:15px;padding:20px;margin:18px 0
+background:linear-gradient(145deg,#1c1c1c,#101010);
+border:1px solid #8c2222;
+border-radius:17px;padding:23px 16px;
+margin:20px 0;box-shadow:0 8px 25px #000
 }
-select,button{
-width:100%;padding:15px;border-radius:10px;
-font-size:18px;margin-top:12px
-}
+h2{color:#f5c542;margin-top:0}
 select{
-background:#080808;color:white;border:1px solid red
+width:100%;padding:16px;
+background:#080808;color:white;
+border:1px solid #c49a35;
+border-radius:10px;font-size:17px
 }
-button{
-background:linear-gradient(90deg,#850000,#ed1111);
-color:white;border:0;font-weight:bold
+button,.btn{
+display:block;width:100%;padding:16px;
+margin-top:13px;border:0;border-radius:10px;
+background:linear-gradient(90deg,#900000,#ed1515);
+color:white;font-size:18px;font-weight:bold;
+text-decoration:none;cursor:pointer
 }
-footer{padding:25px;color:#aaa}
+.gold{
+background:linear-gradient(90deg,#956000,#e5b52b);
+color:#130d00
+}
+.secondary{
+background:#252525;border:1px solid #8c2222
+}
+#result{color:#f5c542;line-height:1.8}
+.features{
+display:grid;grid-template-columns:1fr 1fr;gap:12px
+}
+.feature{
+background:#090909;border:1px solid #393939;
+padding:15px;border-radius:10px;line-height:1.8
+}
+.feature strong{color:#f5c542}
+.contact{line-height:2}
+.contact strong{color:#f5c542}
+footer{
+border-top:1px solid #772222;
+padding:22px;color:#aaa;line-height:2
+}
+.small{font-size:13px;color:#aaa;line-height:1.8}
+@media(max-width:400px){
+.features{grid-template-columns:1fr}
+.brand{font-size:34px}
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">ARSENAL</div>
-<h2>صالة الأرسنال لألعاب البلايستيشن</h2>
-<p>مرحباً بكم في عالم PS4</p>
+<div class="shield"><span>A</span></div>
+<div class="brand">ARSENAL</div>
+<h1>صالة الأرسنال لألعاب البلايستيشن</h1>
+<p>بوابتك لعالم PlayStation</p>
 </header>
 
-<div class="container">
-<div class="panel">
-<h2>🎮 نظام PS4</h2>
-<p>اختر إصدار جهازك</p>
+<main class="container">
+
+<section class="panel">
+<h2>🎮 بوابة PS4</h2>
+<p>اختر إصدار نظام جهازك</p>
+
 <select id="version">
 <option value="">اختر إصدار النظام</option>
 <option>5.05</option>
 <option>6.72</option>
 <option>7.02</option>
 <option>7.55</option>
+<option>8.00</option>
+<option>8.03</option>
+<option>8.50</option>
+<option>8.52</option>
 <option>9.00</option>
 <option>9.03</option>
+<option>9.04</option>
+<option>9.50</option>
 <option>9.60</option>
 <option>10.00</option>
 <option>10.01</option>
+<option>10.50</option>
+<option>10.70</option>
 <option>11.00</option>
 <option>11.02</option>
+<option>11.50</option>
+<option>11.52</option>
 <option>12.00</option>
 <option>12.02</option>
+<option>12.50</option>
+<option>12.52</option>
 <option>13.00</option>
 <option>13.02</option>
+<option>13.50</option>
+<option>13.52</option>
 </select>
-<button onclick="showVersion()">متابعة</button>
+
+<button onclick="selectVersion()">متابعة</button>
 <p id="result"></p>
-</div>
 
-<div class="panel">
+<a class="btn gold"
+href="https://gamerhack.github.io/g2all/index.html"
+target="_blank" rel="noopener">
+الدخول إلى GoldHEN الأصلي
+</a>
+
+<p class="small">
+صفحة GoldHEN الأصلية للمطوّر.
+تحقق من توافق إصدار جهازك قبل الاستخدام.
+</p>
+</section>
+
+<section class="panel">
 <h2>خدمات صالة الأرسنال</h2>
-<p>✔ صيانة أجهزة PS4</p>
-<p>✔ تثبيت الألعاب</p>
-<p>✔ خدمات الأنظمة والبرمجيات</p>
-<p>✔ صيانة أيدي التحكم</p>
+<div class="features">
+<div class="feature">
+<strong>🎮 أجهزة PS3 / PS4 / PS5</strong>
+خدمات الألعاب
 </div>
+<div class="feature">
+<strong>🛠️ الصيانة</strong>
+فحص وصيانة الأجهزة
+</div>
+<div class="feature">
+<strong>🕹️ أيدي التحكم</strong>
+صيانة اليدات
+</div>
+<div class="feature">
+<strong>💿 الألعاب</strong>
+تثبيت وتجهيز الألعاب
+</div>
+</div>
+</section>
 
-<div class="panel">
-<h2>تواصل معنا</h2>
-<p>شبوة / عتق - السوق القديم</p>
-<p>بجانب مسجد ذيبان</p>
-<p>777610067</p>
-</div>
-</div>
+<section class="panel contact">
+<h2>📍 موقعنا</h2>
+<p>شبوة / عتق</p>
+<p>السوق القديم بجانب مسجد ذيبان</p>
+<p><strong>777610067</strong></p>
+<a class="btn secondary"
+href="https://wa.me/967777610067"
+target="_blank" rel="noopener">
+تواصل معنا عبر واتساب
+</a>
+</section>
+
+</main>
 
 <footer>
-جميع الحقوق محفوظة © صالة الأرسنال
+<strong style="color:#f5c542">
+صالة الأرسنال لألعاب البلايستيشن
+</strong>
+<br>
+جميع الحقوق محفوظة © 2026
 </footer>
 
 <script>
-function showVersion(){
-let v=document.getElementById("version").value;
-document.getElementById("result").innerText=
-v ? "تم اختيار إصدار النظام: "+v : "اختر إصدار النظام أولاً";
+function selectVersion(){
+const v=document.getElementById("version").value;
+const r=document.getElementById("result");
+if(!v){
+r.textContent="يرجى اختيار إصدار النظام أولاً";
+return;
+}
+r.textContent="تم اختيار إصدار النظام "+v+
+" . انتقل إلى صفحة GoldHEN الأصلية للتحقق من التوافق.";
 }
 </script>
+
 </body>
 </html>
